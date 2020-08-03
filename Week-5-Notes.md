@@ -1,0 +1,1 @@
+During this week, we create a git repo and uploaded [hello.sh](https://github.com/gmcyber/csi230-demo/blob/master/hello.sh) to it.
